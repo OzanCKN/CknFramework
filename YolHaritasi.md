@@ -35,4 +35,3 @@
 9.	Utilities modülünü ekle.
 10.	Test, dokümantasyon ve editor araçlarını tamamla.
 ---
-Dilersen, bir modülün örnek kodunu veya daha detaylı bir geliştirme adımını da paylaşabilirim. Hangi modülden başlamak istersin?
