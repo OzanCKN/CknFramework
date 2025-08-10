@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CknFramework", "CknFramework.csproj", "{244A5757-3CDB-4334-BA1E-26719D674790}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7E937480-BF88-4911-B64F-FFD6BC4A913B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CknFrameworkTest", "..\CknFrameworkTest\CknFrameworkTest.csproj", "{7E35EBE6-41CE-4E43-8508-D48A5A1636A4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{244A5757-3CDB-4334-BA1E-26719D674790}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{244A5757-3CDB-4334-BA1E-26719D674790}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{244A5757-3CDB-4334-BA1E-26719D674790}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{244A5757-3CDB-4334-BA1E-26719D674790}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E35EBE6-41CE-4E43-8508-D48A5A1636A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E35EBE6-41CE-4E43-8508-D48A5A1636A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E35EBE6-41CE-4E43-8508-D48A5A1636A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E35EBE6-41CE-4E43-8508-D48A5A1636A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{244A5757-3CDB-4334-BA1E-26719D674790} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7E35EBE6-41CE-4E43-8508-D48A5A1636A4} = {7E937480-BF88-4911-B64F-FFD6BC4A913B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A767ABD1-CABC-4B2E-B93F-4DBB6D4C889B}
+	EndGlobalSection
+EndGlobal
